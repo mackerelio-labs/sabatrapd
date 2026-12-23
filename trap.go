@@ -163,7 +163,7 @@ func main() {
 		gs.Version = g.Version3
 		gs.SecurityModel = g.UserSecurityModel
 		gs.SecurityParameters = &g.UsmSecurityParameters{AuthoritativeEngineID: conf.SNMPv3.AuthoritativeEngineID}
-		gs.TrapSecurityParametersTable = usmTable
+		gs.SetTrapSecurityParametersTable(usmTable)
 	}
 	trapListener.Params = gs
 

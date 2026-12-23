@@ -2,7 +2,7 @@ module github.com/mackerelio-labs/sabatrapd
 
 go 1.24.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/gosnmp/gosnmp v1.43.2
